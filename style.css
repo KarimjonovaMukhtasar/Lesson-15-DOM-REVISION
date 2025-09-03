@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:sans-serif;
+}
+
+.main__wrapper{
+    width: 1280px;
+    margin: 15px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#form_wrapper{
+    display: flex;
+    gap: 20px;
+}
+
+#form_wrapper input, button{
+    padding: 8px 12px;
+    width: 220px;
+    border-radius: 5px;
+    outline: none;
+}
+
+#form_wrapper button{
+    background-color: dodgerblue;
+    color: white;
+    border: none;
+}
+.products_wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card_wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width:  250px;
+    box-shadow: 10px 5px 5px gray;
+    padding: 2px;
+}
